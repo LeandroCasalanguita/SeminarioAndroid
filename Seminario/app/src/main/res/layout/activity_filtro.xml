@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+             android:layout_height="match_parent">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        tools:context=".ddl.View.FiltroActivity">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:dividerPadding="8dp"
+            android:showDividers="middle">
+
+            <TextView
+                android:text="@string/filtro_text"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupFiltroTipo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipPc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:text="@string/pc"
+                    android:tag="4" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipConsola"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:text="@string/consola"
+                    android:tag="18" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAccion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:tag="action"
+                    android:text="@string/accion" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAventura"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:text="@string/aventura"
+                    android:tag="adventure" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <TextView
+                android:text="@string/orden"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <RadioGroup
+                android:id="@+id/radioGroupOrden"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:id="@+id/radioAlfabetico"
+                    android:text="@string/alfabetico"
+                    android:layout_height="50.dp"
+                    android:layout_width="match_parent"/>
+
+                <RadioButton
+                    android:id="@+id/radioFecha"
+                    android:text="@string/lanzamiento"
+                    android:layout_height="50.dp"
+                    android:layout_width="match_parent"/>
+
+                <RadioButton
+                    android:id="@+id/radioRating"
+                    android:text="@string/calificacion"
+                    android:layout_height="50.dp"
+                    android:layout_width="match_parent"/>
+            </RadioGroup>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAplicarFiltros"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/aplicar_filtro"
+                android:layout_marginTop="24dp"
+                style="?attr/materialButtonOutlinedStyle"
+                app:cornerRadius="12dp" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

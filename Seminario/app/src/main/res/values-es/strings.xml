@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Seminario</string>
+
+    <string name="btn_filtro">Elige un filtro</string>
+
+    <string name="placeholderBuscar">Buscar por id</string>
+
+    <string name="plataforma">Plataforma</string>
+
+    <string name="filtro">Elige una opción de filtro</string>
+
+    <string name="genero">Género</string>
+
+    <string name="orden">Ordena por</string>
+
+    <string name="calificacion">Por calificación</string>
+
+    <string name="lanzamiento">Por fecha de lanzamiento</string>
+
+    <string name="alfabetico">Alfabético</string>
+
+    <string name="verMas">Detalles</string>
+
+    <string name="aplicar_filtro">Aplicar filtros</string>
+
+    <string name="volver">Volver</string>
+
+    <string name="accion">Acción</string>
+
+    <string name="aventura">Aventura</string>
+
+    <string name="consola">Consola</string>
+
+    <string name="pc">PC</string>
+
+    <string name="filtro_text" >Seleccione el género o plataforma</string>
+    />
+
+</resources>

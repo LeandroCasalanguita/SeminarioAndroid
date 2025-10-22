@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Seminar</string>
+
+    <string name="btn_filtro">Choose a filter</string>
+
+    <string name="placeholderBuscar">Search by ID</string>
+
+    <string name="plataforma">Platform</string>
+
+    <string name="filtro">Choose a filter option</string>
+
+    <string name="genero">Gender</string>
+
+    <string name="orden">Sort by</string>
+
+    <string name="calificacion">By rating</string>
+
+    <string name="lanzamiento">By release date</string>
+
+    <string name="alfabetico">Alphabetical</string>
+
+    <string name="aplicar_filtro">Apply filters</string>
+
+    <string name="verMas">Details</string>
+
+    <string name="volver">Back</string>
+
+    <string name="accion">Action</string>
+
+    <string name="aventura">Adventure</string>
+
+    <string name="consola">Console</string>
+
+    <string name="pc" >PC</string>
+
+    <string name="filtro_text">Select the genre or platform</string>
+
+</resources>
